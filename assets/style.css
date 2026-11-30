@@ -561,3 +561,8 @@ footer.panel{padding-left:calc(var(--g) - var(--edge));padding-right:calc(var(--
 @media (max-width:560px){.grid-cards{grid-template-columns:1fr}}
 .fgrid img.flogo{height:auto;width:230px;margin-bottom:26px}
 .fgrid img.flogo{width:180px}
+.channels{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:860px){.channels{grid-template-columns:1fr}}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.tags li{font-size:12px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--tile);color:var(--navy)}
+.person .ph img{object-position:center 20%}
