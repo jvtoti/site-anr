@@ -566,3 +566,6 @@ footer.panel{padding-left:calc(var(--g) - var(--edge));padding-right:calc(var(--
 .tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
 .tags li{font-size:12px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--tile);color:var(--navy)}
 .person .ph img{object-position:center 20%}
+.sec .head-row p{color:var(--muted)}
+.steps:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.ov-text{max-width:560px}
